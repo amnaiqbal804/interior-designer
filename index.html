@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maison Hale Interiors | Interior Design Studio</title>
+<meta name="description" content="Maison Hale is an interior design studio creating thoughtful, timeless residential and commercial interiors.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{fontFamily:{serif:['"Cormorant Garamond"','Georgia','serif'],sans:['Jost','system-ui','sans-serif']},colors:{ink:'#1f1e1c',ivory:'#faf7f2',sand:'#efe8dd',stone:'#d9d2c5',moss:'#6f7560'}}}}
+</script>
+<style>
+body{font-family:Jost,system-ui,sans-serif;color:#1f1e1c;background:#fff}
+.ph{background:#efe8dd}
+.zoom img{transition:transform .8s cubic-bezier(.2,.6,.2,1)}
+.zoom:hover img{transform:scale(1.05)}
+.btn{transition:background .25s,color .25s,border-color .25s}
+.link{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .3s}
+.link:hover{background-size:100% 1px}
+.rv{opacity:0;transition:opacity .9s ease}
+.rv.in{opacity:1}
+input,select,textarea{border-bottom:1px solid #d9d2c5;background:transparent;padding:.75rem 0;width:100%;outline:none;transition:border-color .2s}
+input:focus,select:focus,textarea:focus{border-color:#1f1e1c}
+a:focus-visible,button:focus-visible{outline:2px solid #6f7560;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transition:none}.zoom img{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body class="antialiased">
+
+<header class="sticky top-0 z-50 bg-white border-b border-stone/70">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 h-20 flex items-center justify-between">
+    <a href="#home" class="flex items-baseline gap-2" aria-label="Maison Hale home">
+      <span class="font-serif text-3xl font-semibold tracking-tight">Maison Hale</span>
+      <span class="text-xs text-ink/60 hidden sm:inline">Interior Studio</span>
+    </a>
+    <nav class="hidden lg:flex items-center gap-9 text-[15px]" aria-label="Main">
+      <a class="link py-1" href="#home">Home</a>
+      <a class="link py-1" href="#about">About Us</a>
+      <a class="link py-1" href="#services">Our Services</a>
+      <a class="link py-1" href="#projects">Projects</a>
+      <a class="link py-1" href="#gallery">Gallery</a>
+      <a class="link py-1" href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn hidden lg:inline-block bg-ink text-white px-6 py-3 text-sm hover:bg-moss">Book a Consultation</a>
+    <button id="menuBtn" class="lg:hidden p-2" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+      <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 8h20M3 18h20"/></svg>
+    </button>
+  </div>
+  <nav id="mobileNav" class="hidden lg:hidden border-t border-stone/70 bg-white px-6 py-6 flex flex-col gap-5 text-lg" aria-label="Mobile">
+    <a href="#home">Home</a><a href="#about">About Us</a><a href="#services">Our Services</a><a href="#projects">Projects</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a>
+    <a href="#contact" class="bg-ink text-white text-center py-3 text-base">Book a Consultation</a>
+  </nav>
+</header>
+
+<main>
+<!-- Hero -->
+<section id="home" class="relative min-h-[88vh] flex items-end ph">
+  <img data-p="hero" alt="Bright modern living room with neutral sofa, wooden floor and large windows" class="absolute inset-0 w-full h-full object-cover" fetchpriority="high">
+  <div class="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent"></div>
+  <div class="relative max-w-7xl mx-auto w-full px-6 lg:px-10 pb-16 lg:pb-24 text-white">
+    <h1 class="font-serif text-5xl md:text-7xl leading-[1.05] max-w-3xl font-medium">Designing Spaces That Inspire Living</h1>
+    <p class="mt-6 max-w-xl text-lg text-white/90 leading-relaxed">We create thoughtful, timeless interiors that bring comfort, beauty, and functionality together. Every space tells a story, and we help you tell yours.</p>
+    <div class="mt-9 flex flex-wrap gap-4">
+      <a href="#projects" class="btn bg-white text-ink px-7 py-3.5 text-sm hover:bg-sand">Explore Our Projects</a>
+      <a href="#contact" class="btn border border-white text-white px-7 py-3.5 text-sm hover:bg-white hover:text-ink">Book a Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="py-24 lg:py-36">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-12 gap-12 lg:gap-20 items-center">
+    <div class="lg:col-span-7 rv ph aspect-[4/3] lg:aspect-[5/4] overflow-hidden">
+      <img data-p="about" alt="Calm living space with linen sofa and natural light" class="w-full h-full object-cover" loading="lazy">
+    </div>
+    <div class="lg:col-span-5 rv">
+      <h2 class="font-serif text-4xl lg:text-5xl leading-tight">Creating Beautiful Spaces, Thoughtfully.</h2>
+      <p class="mt-6 text-ink/75 leading-relaxed text-[17px]">We believe great interior design is more than just decoration. It is about understanding how people live, work, and experience their surroundings. Our approach combines creativity, functionality, and attention to detail.</p>
+      <a href="#philosophy" class="btn inline-block mt-8 border border-ink px-6 py-3 text-sm hover:bg-ink hover:text-white">Discover Our Story</a>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section id="services" class="pb-24 lg:pb-36">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-4 mb-14 rv">
+      <h2 class="font-serif text-4xl lg:text-5xl">Our Services</h2>
+      <p class="text-ink/70 max-w-md">From a single room to an entire building, we handle every stage of the design.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-x-6 gap-y-12">
+      <article class="rv group">
+        <div class="zoom ph aspect-[3/4] overflow-hidden"><img data-p="svc1" alt="Residential living room interior" class="w-full h-full object-cover" loading="lazy"></div>
+        <h3 class="font-serif text-2xl mt-5">Residential Interior Design</h3>
+        <p class="text-ink/70 mt-2 text-[15px] leading-relaxed">Beautiful and functional spaces designed around your lifestyle.</p>
+        <a href="#contact" class="link inline-block mt-4 text-sm">Learn More</a>
+      </article>
+      <article class="rv lg:mt-10">
+        <div class="zoom ph aspect-[3/4] overflow-hidden"><img data-p="svc2" alt="Contemporary commercial office interior" class="w-full h-full object-cover" loading="lazy"></div>
+        <h3 class="font-serif text-2xl mt-5">Commercial Interior Design</h3>
+        <p class="text-ink/70 mt-2 text-[15px] leading-relaxed">Professional environments that inspire creativity and productivity.</p>
+        <a href="#contact" class="link inline-block mt-4 text-sm">Learn More</a>
+      </article>
+      <article class="rv">
+        <div class="zoom ph aspect-[3/4] overflow-hidden"><img data-p="svc3" alt="Open plan space with considered layout" class="w-full h-full object-cover" loading="lazy"></div>
+        <h3 class="font-serif text-2xl mt-5">Space Planning</h3>
+        <p class="text-ink/70 mt-2 text-[15px] leading-relaxed">Smart layouts that make the best use of every corner.</p>
+        <a href="#contact" class="link inline-block mt-4 text-sm">Learn More</a>
+      </article>
+      <article class="rv lg:mt-10">
+        <div class="zoom ph aspect-[3/4] overflow-hidden"><img data-p="svc4" alt="Styled furniture, lighting and textures" class="w-full h-full object-cover" loading="lazy"></div>
+        <h3 class="font-serif text-2xl mt-5">Furniture &amp; Styling</h3>
+        <p class="text-ink/70 mt-2 text-[15px] leading-relaxed">Carefully selected furniture, lighting, textures, and accessories.</p>
+        <a href="#contact" class="link inline-block mt-4 text-sm">Learn More</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="pb-24 lg:pb-36">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="mb-14 rv">
+      <h2 class="font-serif text-4xl lg:text-5xl">Featured Projects</h2>
+      <p class="text-ink/70 mt-4 max-w-lg">A selection of completed homes and workplaces.</p>
+    </div>
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6" id="projGrid"></div>
+  </div>
+</section>
+
+<!-- Philosophy -->
+<section id="philosophy" class="bg-sand">
+  <div class="max-w-7xl mx-auto grid lg:grid-cols-2 items-stretch">
+    <div class="px-6 lg:px-16 py-20 lg:py-32 flex flex-col justify-center rv order-2 lg:order-1">
+      <h2 class="font-serif text-4xl lg:text-6xl leading-tight">Less Clutter. More Meaning.</h2>
+      <p class="mt-6 text-ink/75 text-[17px] leading-relaxed max-w-md">Our philosophy is rooted in simplicity, natural materials, thoughtful details, and spaces that feel as good as they look.</p>
+    </div>
+    <div class="ph min-h-[360px] lg:min-h-[560px] relative order-1 lg:order-2">
+      <img data-p="phil" alt="Minimal interior with timber, stone and soft textiles" class="absolute inset-0 w-full h-full object-cover" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery" class="py-24 lg:py-36">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12 rv">
+      <div>
+        <h2 class="font-serif text-4xl lg:text-5xl">Gallery</h2>
+        <p class="text-ink/70 mt-4 max-w-lg">Two moods, one standard of craft. Browse richly layered luxury interiors or calm, simple spaces.</p>
+      </div>
+      <div class="flex gap-6 text-[15px]" role="group" aria-label="Filter gallery" id="galFilter">
+        <button data-f="all" class="gf pb-1 border-b border-ink" aria-pressed="true">All</button>
+        <button data-f="luxury" class="gf pb-1 border-b border-transparent text-ink/60 hover:text-ink" aria-pressed="false">Luxury</button>
+        <button data-f="simple" class="gf pb-1 border-b border-transparent text-ink/60 hover:text-ink" aria-pressed="false">Simple</button>
+      </div>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4 md:auto-rows-[220px] grid-flow-dense" id="galGrid"></div>
+  </div>
+</section>
+
+<!-- Testimonials -->
+<section class="bg-ivory py-24 lg:py-32">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <h2 class="font-serif text-4xl lg:text-5xl mb-14 rv">Words from our clients</h2>
+    <div class="grid md:grid-cols-3 gap-12">
+      <figure class="rv">
+        <blockquote class="text-[17px] leading-relaxed text-ink/80">They listened first, then designed. Our apartment now feels calm and completely ours, and the process was never stressful.</blockquote>
+        <figcaption class="mt-6 flex items-center gap-3"><span class="w-10 h-10 rounded-full bg-sand grid place-items-center text-sm font-medium">SA</span><span class="text-sm"><b class="font-medium">Sara Ahmed</b><br><span class="text-ink/60">Apartment, Islamabad</span></span></figcaption>
+      </figure>
+      <figure class="rv">
+        <blockquote class="text-[17px] leading-relaxed text-ink/80">The new office layout changed how our team works. Better light, better flow, and they delivered on the date they promised.</blockquote>
+        <figcaption class="mt-6 flex items-center gap-3"><span class="w-10 h-10 rounded-full bg-sand grid place-items-center text-sm font-medium">DK</span><span class="text-sm"><b class="font-medium">Daniyal Khan</b><br><span class="text-ink/60">Studio office, Lahore</span></span></figcaption>
+      </figure>
+      <figure class="rv">
+        <blockquote class="text-[17px] leading-relaxed text-ink/80">Every material was chosen with care. Guests always ask who designed our kitchen, and we are proud to say Maison Hale.</blockquote>
+        <figcaption class="mt-6 flex items-center gap-3"><span class="w-10 h-10 rounded-full bg-sand grid place-items-center text-sm font-medium">MR</span><span class="text-sm"><b class="font-medium">Maryam Raza</b><br><span class="text-ink/60">Family home, Rawalpindi</span></span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="py-24 lg:py-36">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-12 gap-16">
+    <div class="lg:col-span-5 rv">
+      <h2 class="font-serif text-4xl lg:text-5xl leading-tight">Let’s talk about your space.</h2>
+      <p class="mt-6 text-ink/70 leading-relaxed max-w-md">Tell us about your project and we will reply within two working days to arrange a consultation.</p>
+      <dl class="mt-10 space-y-5 text-[15px]">
+        <div><dt class="text-ink/55">Email</dt><dd><a class="link" href="mailto:hello@maisonhale.studio">hello@maisonhale.studio</a></dd></div>
+        <div><dt class="text-ink/55">Phone</dt><dd><a class="link" href="tel:+925100000000">+92 51 000 0000</a></dd></div>
+        <div><dt class="text-ink/55">Studio</dt><dd>14 Jinnah Avenue, Blue Area, Islamabad</dd></div>
+      </dl>
+      <div class="flex gap-4 mt-10">
+        <a href="#" aria-label="Instagram" class="w-10 h-10 border border-stone grid place-items-center hover:bg-ink hover:text-white btn"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="2" width="14" height="14" rx="4"/><circle cx="9" cy="9" r="3.2"/><circle cx="13" cy="5" r=".6" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="Pinterest" class="w-10 h-10 border border-stone grid place-items-center hover:bg-ink hover:text-white btn"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="9" r="7"/><path d="M8 6.5c2-1 4 .3 3.6 2.2-.3 1.5-1.3 2.3-2.2 2L8 16"/></svg></a>
+        <a href="#" aria-label="LinkedIn" class="w-10 h-10 border border-stone grid place-items-center hover:bg-ink hover:text-white btn"><svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7v8M3 3.5v.1M7 15V7m0 3c0-2 5-3 5 0v5"/></svg></a>
+      </div>
+    </div>
+    <form id="form" class="lg:col-span-7 grid sm:grid-cols-2 gap-x-8 gap-y-6 rv" novalidate>
+      <label class="text-sm text-ink/60">Full Name<input type="text" name="name" required autocomplete="name"></label>
+      <label class="text-sm text-ink/60">Email Address<input type="email" name="email" required autocomplete="email"></label>
+      <label class="text-sm text-ink/60">Phone Number<input type="tel" name="phone" autocomplete="tel"></label>
+      <label class="text-sm text-ink/60">Project Type
+        <select name="type"><option>Residential</option><option>Commercial</option><option>Space planning</option><option>Furniture &amp; styling</option></select></label>
+      <label class="text-sm text-ink/60 sm:col-span-2">Message<textarea name="message" rows="4" required></textarea></label>
+      <div class="sm:col-span-2 flex items-center gap-5">
+        <button class="btn bg-ink text-white px-8 py-3.5 text-sm hover:bg-moss" type="submit">Send Inquiry</button>
+        <p id="formMsg" class="text-sm text-moss" role="status"></p>
+      </div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="bg-sand pt-20 pb-8">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-12">
+    <div>
+      <p class="font-serif text-3xl font-semibold">Maison Hale</p>
+      <p class="mt-4 text-sm text-ink/70 leading-relaxed max-w-xs">An interior design studio creating calm, enduring homes and workplaces.</p>
+    </div>
+    <div><p class="font-medium mb-4">Navigate</p><ul class="space-y-2 text-sm text-ink/75"><li><a class="link" href="#home">Home</a></li><li><a class="link" href="#about">About Us</a></li><li><a class="link" href="#projects">Projects</a></li><li><a class="link" href="#gallery">Gallery</a></li></ul></div>
+    <div><p class="font-medium mb-4">Services</p><ul class="space-y-2 text-sm text-ink/75"><li>Residential Design</li><li>Commercial Design</li><li>Space Planning</li><li>Furniture &amp; Styling</li></ul></div>
+    <div><p class="font-medium mb-4">Contact</p><ul class="space-y-2 text-sm text-ink/75"><li>hello@maisonhale.studio</li><li>+92 51 000 0000</li><li>Blue Area, Islamabad</li><li class="pt-2 flex gap-4"><a class="link" href="#">Instagram</a><a class="link" href="#">Pinterest</a><a class="link" href="#">LinkedIn</a></li></ul></div>
+  </div>
+  <p class="max-w-7xl mx-auto px-6 lg:px-10 mt-16 pt-6 border-t border-stone text-xs text-ink/60">© <span id="yr">2026</span> Maison Hale Interiors. All rights reserved.</p>
+</footer>
+
+<script>
+// Photography: Unsplash (free licence). Swap any ID or use your own files in /images.
+const U=(id,w=1400)=>`https://images.unsplash.com/${id}?auto=format&fit=crop&q=75&w=${w}`;
+const P={
+ hero:'photo-1618221195710-dd6b41faaea6', about:'photo-1600210492486-724fe5c67fb0',
+ svc1:'photo-1493663284031-b7e3aefcae8e', svc2:'photo-1497366216548-37526070297c',
+ svc3:'photo-1586023492125-27b2c045efd7', svc4:'photo-1600607687939-ce8a6c25118c',
+ phil:'photo-1631679706909-1844bbd07221',
+ bed:'photo-1616594039964-ae9021a400a0', dine:'photo-1617806118233-18e1de247200',
+ kit:'photo-1556911220-bff31c812dba', apt:'photo-1600566753190-17f0baa2a6c3',
+ off:'photo-1497366811353-6870744d04b2', bath:'photo-1552321554-5fefe8c9ef14',
+ liv2:'photo-1600585154340-be6161a56a0c', bed2:'photo-1540518614846-7eded433c457', kit2:'photo-1556228453-efd6c1ff04f6',
+ lx1:'photo-1613977257363-707ba9348227', lx2:'photo-1600607688969-a5bfcd646154', lx3:'photo-1600566752355-35792bedcfea',
+ lx4:'photo-1600607687644-c7171b42498f', lx5:'photo-1618219908412-a29a1bb7b86e', lx6:'photo-1600566753086-00f18fb6b3ea',
+ sm1:'photo-1502672260266-1c1ef2d93688', sm2:'photo-1522708323590-d24dbb6b0267', sm3:'photo-1484154218962-a197022b5858',
+ sm4:'photo-1513694203232-719a280e022f', sm5:'photo-1560448204-e02f11c3d0e2', sm6:'photo-1615529328331-f8917597711f'
+};
+const projects=[
+ ['Modern Minimalist Living Room','svc4'],['Contemporary Luxury Bedroom','bed'],['Elegant Dining Space','dine'],
+ ['Modern Kitchen Interior','kit'],['Scandinavian Apartment','apt'],['Contemporary Office Design','off']];
+const gallery=[ // [key, alt, grid classes, style]
+ ['lx1','Luxury living room with marble and statement lighting','col-span-2 row-span-2','luxury'],
+ ['sm1','Simple bright living room','','simple'],
+ ['sm2','Simple Scandinavian apartment','','simple'],
+ ['lx2','Luxury dining room with stone table','row-span-2','luxury'],
+ ['sm3','Simple minimalist kitchen','','simple'],
+ ['lx3','Luxury bedroom with layered textiles','col-span-2','luxury'],
+ ['sm4','Simple living room with natural light','','simple'],
+ ['bath','Luxury bathroom with marble surfaces','row-span-2','luxury'],
+ ['sm5','Simple modern interior in neutral tones','','simple'],
+ ['lx4','Luxury lounge with designer furniture','','luxury'],
+ ['off','Stylish office interior','col-span-2','simple'],
+ ['sm6','Simple calm bedroom','','simple'],
+ ['lx5','Luxury living space with warm wood and brass','','luxury'],
+ ['lx6','Luxury open-plan interior','col-span-2','luxury']];
+
+const fallback=e=>{const i=e.target;i.onerror=null;i.removeAttribute('src');i.style.display='none'};
+document.getElementById('projGrid').innerHTML=projects.map(([t,k],i)=>`
+ <article class="rv zoom relative ph aspect-[4/5] overflow-hidden group" style="transition-delay:${(i%3)*80}ms">
+  <img data-p="${k}" alt="${t}" class="w-full h-full object-cover" loading="lazy">
+  <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 group-focus-within:opacity-100 transition-opacity duration-500"></div>
+  <h3 class="absolute left-6 bottom-6 right-6 font-serif text-2xl text-white translate-y-2 opacity-0 group-hover:opacity-100 group-hover:translate-y-0 transition duration-500">${t}</h3>
+ </article>`).join('');
+const galGrid=document.getElementById('galGrid');
+galGrid.innerHTML=gallery.map(([k,a,c,t])=>`
+ <div data-s="${t}" class="g rv zoom ph overflow-hidden aspect-square md:aspect-auto ${c}"><img data-p="${k}" alt="${a}" class="w-full h-full object-cover" loading="lazy"></div>`).join('');
+
+document.querySelectorAll('img[data-p]').forEach(i=>{i.onerror=fallback;i.src=U(P[i.dataset.p],i.dataset.p==='hero'?1800:1000)});
+
+// Gallery filter
+document.getElementById('galFilter').onclick=e=>{
+ const b=e.target.closest('.gf');if(!b)return;const f=b.dataset.f;
+ document.querySelectorAll('.gf').forEach(x=>{const on=x===b;x.setAttribute('aria-pressed',on);x.classList.toggle('border-ink',on);x.classList.toggle('border-transparent',!on);x.classList.toggle('text-ink/60',!on)});
+ galGrid.querySelectorAll('.g').forEach(g=>{
+  const show=f==='all'||g.dataset.s===f;g.style.display=show?'':'none';
+  // reset spans when filtered so the grid stays tidy
+  g.classList.toggle('!col-span-1',f!=='all');g.classList.toggle('!row-span-1',f!=='all');
+  g.classList.toggle('md:!aspect-[4/3]',f!=='all');
+ });
+ galGrid.classList.toggle('md:auto-rows-[220px]',f==='all');
+};
+
+// Mobile menu
+const mb=document.getElementById('menuBtn'),mn=document.getElementById('mobileNav');
+const setMenu=o=>{mn.classList.toggle('hidden',!o);mb.setAttribute('aria-expanded',o)};
+mb.onclick=()=>setMenu(mn.classList.contains('hidden'));
+mn.querySelectorAll('a').forEach(a=>a.onclick=()=>setMenu(false));
+
+// Fade-in on scroll
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+// Form (front-end only: connect to your backend or a form service)
+document.getElementById('form').onsubmit=e=>{
+ e.preventDefault();const f=e.target,m=document.getElementById('formMsg');
+ if(!f.name.value.trim()||!/\S+@\S+\.\S+/.test(f.email.value)||!f.message.value.trim()){m.style.color='#9a3b2e';m.textContent='Please add your name, a valid email and a message.';return}
+ m.style.color='';m.textContent='Thank you. We will be in touch within two working days.';f.reset();
+};
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
